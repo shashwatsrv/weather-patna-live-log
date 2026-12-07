@@ -2854,3 +2854,4 @@ Traceback (most recent call last):
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.594&longitude=85.138&timezone=GMT&hourly=temperature_2m%2Crelative_humidity_2m%2Cdew_point_2m%2Csurface_pressure%2Cwind_speed_10m%2Cwind_direction_10m%2Ccloud_cover%2Cprecipitation&models=ecmwf_ifs025&past_days=3&forecast_days=1
 
+2026-12-07 00:30Z issue 2026-12-07 00Z: logged 3 rows
