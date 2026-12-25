@@ -3857,3 +3857,4 @@ Traceback (most recent call last):
     raise ReadTimeout(e, request=request)
 requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=60)
 
+2026-12-25 18:30Z issue 2026-12-25 18Z: logged 3 rows
